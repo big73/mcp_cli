@@ -95,6 +95,18 @@ Commands will auto-complete when you press Tab.
 
 ## Development
 
+### Running the MCP Inspector (Dev Mode)
+
+To inspect and test the MCP server tools, resources, and prompts interactively, start `mcp_server.py` in development mode (with your virtual environment activated):
+
+```bash
+mcp dev mcp_server.py
+```
+
+(Or with `uv` directly: `uv run mcp dev mcp_server.py`)
+
+On the first run, you may be prompted to install `@modelcontextprotocol/inspector` (`Ok to proceed? (y)`). Once started, the MCP Inspector Web UI will be available locally (by default at `http://127.0.0.1:6274` with a generated `MCP_INSPECTOR_API_TOKEN`) and will open automatically in your browser.
+
 ### Adding New Documents
 
 Edit the `mcp_server.py` file to add new documents to the `docs` dictionary.
