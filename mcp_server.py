@@ -71,7 +71,7 @@ def fetch_doc(doc_id: str) -> str:
 # TODO: Write a prompt to rewrite a doc in markdown format
 @mcp.prompt(
     name="format",
-    description="Format document's content in markdown"
+    description="Rewrite all the document's content in markdown format"
 )
 def format_document(
     doc_id: str = Field(description="Id of the document to format")
